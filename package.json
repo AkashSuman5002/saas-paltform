@@ -1,0 +1,21 @@
+{
+  "name": "saas-starter",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "create-super-admin": "npm run create-super-admin --workspace backend",
+    "seed": "npm run seed --workspace backend",
+    "check-mongo": "npm run check-mongo --workspace backend",
+    "import-demo": "npm run import-demo --workspace backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

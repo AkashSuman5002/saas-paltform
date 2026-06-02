@@ -1,0 +1,462 @@
+{
+  "users": [
+    {
+      "id": "8e02bb0f-010a-488b-bb8a-041c33dbdf36",
+      "name": "Test",
+      "email": "test@example.com",
+      "password": "$2a$10$l02aWfxCh.rwWnaSEqgb/uZvd/.yRX9ihHHm9khbFu6nn3u3WcBmK",
+      "role": "user",
+      "organization_id": null,
+      "created_at": "2026-06-01T07:37:41.936Z"
+    },
+    {
+      "id": "888aaa6e-544e-42ac-adeb-64f8a644d6e7",
+      "name": "AKASH SUMAN",
+      "email": "23cs3005@rgipt.ac.in",
+      "password": "$2a$10$751hHGAkAL/iZimWPblse.HOn8SEO9ajsu9jmipA86uudZw1KGgdy",
+      "role": "admin",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "created_at": "2026-06-01T07:39:48.815Z"
+    },
+    {
+      "id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "name": "AKASH SUMAN",
+      "email": "akashsuman457@gmail.com",
+      "password": "$2a$10$UMbF574CAvtLDEU683spL.MHBSuasMZhlZeDOfLFYhZ0qYCkWucAu",
+      "role": "user",
+      "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "created_at": "2026-06-01T07:40:43.327Z"
+    },
+    {
+      "id": "47b24670-bb49-4d26-a2fb-2c09389a7141",
+      "name": "AKASH SUMAN",
+      "email": "23cs3051@rgipt.ac.in",
+      "password": "$2a$10$A/W4ogVRFW/9shmB1r8Uye8jGUwVYsliaiklSDiMkPEt4BO/mY5EK",
+      "role": "user",
+      "organization_id": "35eb1d59-4fdb-47a5-a24a-c4a96449222e",
+      "created_at": "2026-06-01T07:55:49.082Z"
+    },
+    {
+      "id": "70648aff-21d7-4fac-b0c5-ebbbf7514daa",
+      "name": "AKASH SUMAN",
+      "email": "23cs3048@rgipt.ac.in",
+      "password": "$2a$10$AC/MPncUdgb8JlvA88ycluRAz//A84wrXsiG9NMP6TpY5RhhAxPFC",
+      "role": "user",
+      "organization_id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+      "created_at": "2026-06-01T08:00:07.182Z"
+    },
+    {
+      "id": "c2c61bd9-ff3a-4167-a364-6181cc2bfece",
+      "name": "Super Admin",
+      "email": "superadmin@saas.local",
+      "password": "$2a$10$EAj9Ms.guUxoWi8qaiu/9OK4cr2lQ.hbeKStlNtG1.Mjd2UOFgGZq",
+      "role": "super_admin",
+      "organization_id": null,
+      "created_at": "2026-06-01T08:25:20.471Z"
+    },
+    {
+      "id": "89393dad-cfa8-456f-8dad-48514848c2dd",
+      "name": "sanu",
+      "email": "asbdahsj@gmail.com",
+      "password": "$2a$10$tSHw0MqSFKXhfxFeiohwKub0klrGEeBUBVSIJyWRnphG/AigrbU6.",
+      "role": "user",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "created_at": "2026-06-01T09:13:50.715Z"
+    },
+    {
+      "id": "5849d765-b520-4d6b-bcfc-d63beb5f2968",
+      "name": "shivam",
+      "email": "dasjdsbn@gmail.com",
+      "password": "$2a$10$YGgdEAFSkKIqKNDWIiAUrO2byvYEwk49hTOpLNzB8Bf0VgakS3AYK",
+      "role": "user",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "created_at": "2026-06-01T09:17:33.336Z"
+    },
+    {
+      "id": "c634f872-ae84-46e1-b0f5-a333d71efa81",
+      "name": "Akash Suman",
+      "email": "abc@gmail.com",
+      "password": "$2a$10$sLRpqNIuZyvnzIklwEaBPuzfJAeEX6/y8V0UpL/p7.6q7sCgF2wCG",
+      "role": "admin",
+      "organization_id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+      "created_at": "2026-06-01T09:39:49.762Z"
+    },
+    {
+      "id": "818fd178-1763-41c8-b3c1-d4a0927d2822",
+      "name": "sanu",
+      "email": "abcd@gmail.com",
+      "password": "$2a$10$vCBcyLMlMVN9wdEbJbtrWe00cN.DLlEhJhBzGFRObbRD/k08iDKZa",
+      "role": "user",
+      "organization_id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+      "created_at": "2026-06-01T09:40:27.263Z"
+    },
+    {
+      "id": "d1f236f9-7d36-4601-b878-d5fffacadb55",
+      "name": "tarun",
+      "email": "abcde@gmail.com",
+      "password": "$2a$10$05SbVatPCI8Hixo/dVF4ius80Vgj5YdMOLUD1DXebdjd5w.zrFJ32",
+      "role": "user",
+      "organization_id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+      "created_at": "2026-06-01T09:42:55.808Z"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "company_name": "synilogic tech",
+      "owner_id": "888aaa6e-544e-42ac-adeb-64f8a644d6e7",
+      "status": "active",
+      "created_at": "2026-06-01T07:39:48.818Z"
+    },
+    {
+      "id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "company_name": "synilogic tech",
+      "owner_id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "status": "active",
+      "created_at": "2026-06-01T07:40:43.330Z"
+    },
+    {
+      "id": "35eb1d59-4fdb-47a5-a24a-c4a96449222e",
+      "company_name": "xyz",
+      "owner_id": "47b24670-bb49-4d26-a2fb-2c09389a7141",
+      "status": "active",
+      "created_at": "2026-06-01T07:55:49.085Z"
+    },
+    {
+      "id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+      "company_name": "AKASH SUMAN's Workspace",
+      "owner_id": "70648aff-21d7-4fac-b0c5-ebbbf7514daa",
+      "status": "active",
+      "created_at": "2026-06-01T08:00:07.185Z"
+    },
+    {
+      "id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+      "company_name": "XYZ",
+      "owner_id": "c634f872-ae84-46e1-b0f5-a333d71efa81",
+      "status": "active",
+      "created_at": "2026-06-01T09:39:49.772Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "3c2e7f1d-aa7c-453c-8f75-52de1ab8c527",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "plan_id": "demo-plan-1",
+      "plan_name": "Starter",
+      "plan_price": 499,
+      "status": "pending",
+      "created_at": "2026-06-01T07:39:55.917Z"
+    },
+    {
+      "id": "db8e69b7-7b85-4e35-adda-a0f0b5762cef",
+      "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "plan_id": "demo-plan-1",
+      "plan_name": "Starter",
+      "plan_price": 499,
+      "status": "pending",
+      "created_at": "2026-06-01T07:40:49.684Z"
+    },
+    {
+      "id": "26f44cfb-7e1c-4968-b7d0-54e6f754227b",
+      "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "plan_id": "demo-plan-1",
+      "plan_name": "Starter",
+      "plan_price": 499,
+      "status": "active",
+      "created_at": "2026-06-01T07:45:01.384Z"
+    },
+    {
+      "id": "8e69b218-557b-43bd-98cd-4a6e06865c5b",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "plan_id": "demo-plan-1",
+      "plan_name": "Starter",
+      "plan_price": 499,
+      "status": "active",
+      "created_at": "2026-06-01T07:51:04.127Z"
+    },
+    {
+      "id": "8e0ece37-3a05-45f9-bd9d-b42b5b8bf4cb",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T07:54:25.909Z"
+    },
+    {
+      "id": "bd1d2187-6ad3-407b-a9f1-f912a33e373d",
+      "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T08:13:35.264Z"
+    },
+    {
+      "id": "a71aaa53-3778-42b9-98c4-d73c3d165d6b",
+      "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T08:17:35.439Z"
+    },
+    {
+      "id": "4465ba47-bfb7-445b-a9fd-d58e190855ba",
+      "organization_id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T08:18:30.360Z"
+    },
+    {
+      "id": "77c22744-ef7d-49bf-a505-fc2986d396ad",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T09:14:22.868Z"
+    },
+    {
+      "id": "bb30020e-db92-4bb6-ab3a-c533c988bdf4",
+      "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T09:18:08.711Z"
+    },
+    {
+      "id": "9f9047d6-066a-4fe4-a3bd-8e2fe52d602b",
+      "organization_id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Pro",
+      "plan_price": 999,
+      "status": "active",
+      "created_at": "2026-06-01T09:41:08.494Z"
+    },
+    {
+      "id": "3fb4674f-93e4-4044-b768-ebb968e77a91",
+      "organization_id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+      "plan_id": "demo-plan-2",
+      "plan_name": "Starter",
+      "plan_price": 499,
+      "status": "active",
+      "created_at": "2026-06-01T10:05:30.168Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "a2b0e5a6-c9d2-4ff7-8cb5-4e9962de55be",
+      "user_id": "888aaa6e-544e-42ac-adeb-64f8a644d6e7",
+      "subscription_id": "3c2e7f1d-aa7c-453c-8f75-52de1ab8c527",
+      "amount": 499,
+      "payment_method": "razorpay",
+      "transaction_id": "txn_1780299595918",
+      "status": "pending",
+      "created_at": "2026-06-01T07:39:55.919Z"
+    },
+    {
+      "id": "39104812-f529-4337-bd9f-8659d321812d",
+      "user_id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "subscription_id": "db8e69b7-7b85-4e35-adda-a0f0b5762cef",
+      "amount": 499,
+      "payment_method": "razorpay",
+      "transaction_id": "txn_1780299649685",
+      "status": "pending",
+      "created_at": "2026-06-01T07:40:49.686Z"
+    },
+    {
+      "id": "a57d7c51-c738-46ea-8eff-04d1db175622",
+      "user_id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "subscription_id": "26f44cfb-7e1c-4968-b7d0-54e6f754227b",
+      "amount": 499,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780299919176",
+      "status": "paid",
+      "created_at": "2026-06-01T07:45:01.386Z",
+      "subscription": {
+        "id": "26f44cfb-7e1c-4968-b7d0-54e6f754227b",
+        "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+        "plan_id": "demo-plan-1",
+        "plan_name": "Starter",
+        "plan_price": 499,
+        "status": "active",
+        "created_at": "2026-06-01T07:45:01.384Z"
+      }
+    },
+    {
+      "id": "c438a58d-9a11-48a8-819f-ea2617b0d47a",
+      "user_id": "888aaa6e-544e-42ac-adeb-64f8a644d6e7",
+      "subscription_id": "8e69b218-557b-43bd-98cd-4a6e06865c5b",
+      "amount": 499,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780300272005",
+      "status": "paid",
+      "created_at": "2026-06-01T07:51:04.130Z",
+      "subscription": {
+        "id": "8e69b218-557b-43bd-98cd-4a6e06865c5b",
+        "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+        "plan_id": "demo-plan-1",
+        "plan_name": "Starter",
+        "plan_price": 499,
+        "status": "active",
+        "created_at": "2026-06-01T07:51:04.127Z"
+      }
+    },
+    {
+      "id": "2b5de80a-f5e6-4d75-b32d-ac689fa26373",
+      "user_id": "888aaa6e-544e-42ac-adeb-64f8a644d6e7",
+      "subscription_id": "8e0ece37-3a05-45f9-bd9d-b42b5b8bf4cb",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780300478941",
+      "status": "paid",
+      "created_at": "2026-06-01T07:54:25.912Z",
+      "subscription": {
+        "id": "8e0ece37-3a05-45f9-bd9d-b42b5b8bf4cb",
+        "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T07:54:25.909Z"
+      }
+    },
+    {
+      "id": "3e5464f8-7295-4497-8159-84f0f9a3ad12",
+      "user_id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "subscription_id": "bd1d2187-6ad3-407b-a9f1-f912a33e373d",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780301632061",
+      "status": "paid",
+      "created_at": "2026-06-01T08:13:35.268Z",
+      "subscription": {
+        "id": "bd1d2187-6ad3-407b-a9f1-f912a33e373d",
+        "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T08:13:35.264Z"
+      }
+    },
+    {
+      "id": "9d3b38ef-91bf-45c7-be8f-fd84c294af89",
+      "user_id": "47acdf13-6458-4e1a-8ed4-63a35b59edbc",
+      "subscription_id": "a71aaa53-3778-42b9-98c4-d73c3d165d6b",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780301865171",
+      "status": "paid",
+      "created_at": "2026-06-01T08:17:35.443Z",
+      "subscription": {
+        "id": "a71aaa53-3778-42b9-98c4-d73c3d165d6b",
+        "organization_id": "3acfdf4e-17b2-4dce-96eb-3ef651f5fc19",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T08:17:35.439Z"
+      }
+    },
+    {
+      "id": "f05cf00f-febd-4a2f-bd0b-8865d364aae7",
+      "user_id": "70648aff-21d7-4fac-b0c5-ebbbf7514daa",
+      "subscription_id": "4465ba47-bfb7-445b-a9fd-d58e190855ba",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780301919194",
+      "status": "paid",
+      "created_at": "2026-06-01T08:18:30.363Z",
+      "subscription": {
+        "id": "4465ba47-bfb7-445b-a9fd-d58e190855ba",
+        "organization_id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T08:18:30.360Z"
+      }
+    },
+    {
+      "id": "685a2bdc-e41a-44f5-b638-888a457fb46a",
+      "user_id": "89393dad-cfa8-456f-8dad-48514848c2dd",
+      "subscription_id": "77c22744-ef7d-49bf-a505-fc2986d396ad",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780305273862",
+      "status": "paid",
+      "created_at": "2026-06-01T09:14:22.872Z",
+      "subscription": {
+        "id": "77c22744-ef7d-49bf-a505-fc2986d396ad",
+        "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T09:14:22.868Z"
+      }
+    },
+    {
+      "id": "fc155fc9-bbfc-45c7-a664-6ecfbd92c2a4",
+      "user_id": "5849d765-b520-4d6b-bcfc-d63beb5f2968",
+      "subscription_id": "bb30020e-db92-4bb6-ab3a-c533c988bdf4",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780305503476",
+      "status": "paid",
+      "created_at": "2026-06-01T09:18:08.714Z",
+      "subscription": {
+        "id": "bb30020e-db92-4bb6-ab3a-c533c988bdf4",
+        "organization_id": "4793ede9-9ab6-4724-bc7a-83388a0b16aa",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T09:18:08.711Z"
+      }
+    },
+    {
+      "id": "f212479c-028a-47fe-8476-8fe91fcd6b21",
+      "user_id": "818fd178-1763-41c8-b3c1-d4a0927d2822",
+      "subscription_id": "9f9047d6-066a-4fe4-a3bd-8e2fe52d602b",
+      "amount": 999,
+      "payment_method": "upi",
+      "transaction_id": "upi_1780306886017",
+      "status": "paid",
+      "created_at": "2026-06-01T09:41:08.504Z",
+      "subscription": {
+        "id": "9f9047d6-066a-4fe4-a3bd-8e2fe52d602b",
+        "organization_id": "1f2907e5-1b66-46e1-bfe0-ac2ef2e7dec8",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Pro",
+        "plan_price": 999,
+        "status": "active",
+        "created_at": "2026-06-01T09:41:08.494Z"
+      }
+    },
+    {
+      "id": "52276885-0f85-4edd-b075-b2755c3108c4",
+      "user_id": "70648aff-21d7-4fac-b0c5-ebbbf7514daa",
+      "subscription_id": "3fb4674f-93e4-4044-b768-ebb968e77a91",
+      "amount": 499,
+      "payment_method": "wallet",
+      "transaction_id": "wallet_1780308337954",
+      "status": "paid",
+      "created_at": "2026-06-01T10:05:30.179Z",
+      "subscription": {
+        "id": "3fb4674f-93e4-4044-b768-ebb968e77a91",
+        "organization_id": "ee5a04c4-6d63-44d4-9ac9-478d1ee9f0c4",
+        "plan_id": "demo-plan-2",
+        "plan_name": "Starter",
+        "plan_price": 499,
+        "status": "active",
+        "created_at": "2026-06-01T10:05:30.168Z"
+      }
+    }
+  ]
+}
